@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "embarko",
   "version": "1.0.0",
-  "description": "DeA shared workspace to publish, use and improve anything built with AI.
+  "description": "A shared workspace to publish, use and improve anything built with AI.",
   "author": {
     "name": "Walkover",
     "url": "https://embarko.ai",

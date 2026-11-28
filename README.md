@@ -4,7 +4,7 @@
 
 [![MCP Badge](https://lobehub.com/badge/mcp/embarko?style=plastic)](https://lobehub.com/mcp/embarko)
 
-Deploy and host AI-built apps and websites, and get a live URL without any DevOps setup. [Embarko](https://embarko.ai) runs the app at `https://<app-name>.embarko.app`.
+A shared workspace to publish, use and improve anything built with AI. [Embarko](https://embarko.ai) runs the app at `https://<app-name>.embarko.app`.
 
 This is a remote MCP server (Streamable HTTP) at `https://mcp.embarko.ai/mcp`. Nothing to install: your AI tool connects to it, and you sign in to Embarko once through OAuth (the same account as embarko.ai).
 

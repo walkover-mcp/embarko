@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.swayammaheshwari/embarko-mcp",
   "title": "Embarko",
-  "description": "Deploy and host AI-built apps and websites, and get a live URL without any DevOps setup.",
-  "version": "1.0.2",
+  "description": "DeA shared workspace to publish, use and improve anything built with AI.
+  "version": "1.1.0.3
   "websiteUrl": "https://embarko.ai",
   "repository": {
     "url": "https://github.com/walkover-mcp/embarko",

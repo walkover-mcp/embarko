@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "embarko",
   "version": "1.0.0",
-  "description": "Deploy and host AI-built apps and websites with a live URL — no DevOps setup required.",
+  "description": "DeA shared workspace to publish, use and improve anything built with AI.
   "author": {
     "name": "Walkover",
     "url": "https://embarko.ai",

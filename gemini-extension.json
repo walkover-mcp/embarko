@@ -1,0 +1,11 @@
+{
+  "name": "embarko",
+  "version": "1.0.0",
+  "description": "A shared workspace to publish, use and improve anything built with AI.",
+  "mcpServers": {
+    "embarko": {
+      "httpUrl": "https://mcp.embarko.ai/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

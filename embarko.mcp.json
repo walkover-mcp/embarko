@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "embarko": {
+      "type": "streamable-http",
+      "url": "https://mcp.embarko.ai/mcp",
+      "description": "A shared workspace to publish, use and improve anything built with AI."
+    }
+  }
+}

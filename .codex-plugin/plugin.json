@@ -1,0 +1,30 @@
+{
+  "name": "embarko",
+  "version": "1.0.0",
+  "description": "A shared workspace to publish, use and improve anything built with AI.",
+  "author": {
+    "name": "Walkover",
+    "email": "yogesh@viasocket.com",
+    "url": "https://github.com/walkover-mcp"
+  },
+  "homepage": "https://embarko.ai",
+  "repository": "https://github.com/walkover-mcp/embarko",
+  "license": "MIT",
+  "keywords": [
+    "embarko",
+    "embarko-mcp",
+    "embarko-deploy",
+    "embarko-app"
+  ],
+  "interface": {
+    "displayName": "Embarko",
+    "shortDescription": "A shared workspace to publish, use and improve anything built with AI.",
+    "longDescription": "Built something with AI? Put it online with Embarko, whether it’s an HTML page, website, report, presentation, dashboard or full application. Get a live URL, share it with anyone, and let your team use and improve it with their preferred AI. Embarko handles the hosting and deployment.",
+    "developerName": "Walkover",
+    "category": "Productivity",
+    "websiteURL": "https://embarko.ai",
+    "privacyPolicyURL": "https://embarko.ai/privacy",
+    "composerIcon": "./assets/embarko-logo.png",
+    "logo": "./assets/embarko-logo.png"
+  }
+}

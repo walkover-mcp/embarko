@@ -1,0 +1,25 @@
+{
+  "name": "embarko",
+  "version": "1.0.0",
+  "description": "A shared workspace to publish, use and improve anything built with AI.",
+  "author": {
+    "name": "Walkover",
+    "url": "https://github.com/walkover-mcp"
+  },
+  "homepage": "https://embarko.ai",
+  "repository": "https://github.com/walkover-mcp/embarko",
+  "license": "MIT",
+  "keywords": [
+    "embarko",
+    "embarko mcp",
+    "embarko deploy",
+    "embarko app"
+  ],
+  "logo": "assets/embarko-logo.png",
+  "mcpServers": {
+    "embarko": {
+      "type": "http",
+      "url": "https://mcp.embarko.ai/mcp"
+    }
+  }
+}

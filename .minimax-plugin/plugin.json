@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "embarko",
+  "displayName": "Embarko",
+  "version": "1.0.0",
+  "description": "A shared workspace to publish, use and improve anything built with AI.",
+  "author": "Walkover",
+  "icon": "assets/embarko-logo.png",
+  "category": "Productivity",
+  "exampleQueries": [],
+  "apps": [],
+  "mcpServers": [
+    "embarko.mcp.json"
+  ],
+  "skills": []
+}

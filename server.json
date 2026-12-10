@@ -3,7 +3,7 @@
   "name": "io.github.swayammaheshwari/embarko-mcp",
   "title": "Embarko",
   "description": "A shared workspace to publish, use and improve anything built with AI.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://embarko.ai",
   "repository": {
     "url": "https://github.com/walkover-mcp/embarko",
@@ -11,9 +11,11 @@
   },
   "icons": [
     {
-      "src": "https://embarko.ai/assets/embarko-icon.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "src": "https://storage.googleapis.com/stuff.thingsofbrand.com/embarko.ai/images/img5_embarko.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "245x245"
+      ]
     }
   ],
   "remotes": [

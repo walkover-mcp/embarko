@@ -2,7 +2,7 @@
 
 # Embarko
 
-[![MCP Badge](https://lobehub.com/badge/mcp/embarko?style=plastic)](https://lobehub.com/mcp/embarko)
+[![MCP Badge](https://lobehub.com/badge/mcp/embarko?style=plastic)](https://lobehub.com/mcp/embarko) [![Embarko MCP connector](https://glama.ai/mcp/connectors/io.github.swayammaheshwari/embarko-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.swayammaheshwari/embarko-mcp)
 
 A shared workspace to publish, use and improve anything built with AI. [Embarko](https://embarko.ai) runs the app at `https://<app-name>.embarko.app`.
 
